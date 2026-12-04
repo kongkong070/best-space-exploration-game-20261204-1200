@@ -1,0 +1,39 @@
+/* Lumen Drift page shell: a framed star-chart table on a dark cabin wall. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #05070f;
+  color: #cfe6ff;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 18px;
+  background:
+    radial-gradient(900px 500px at 20% 10%, rgba(64, 40, 120, 0.35), transparent 60%),
+    radial-gradient(800px 520px at 85% 90%, rgba(10, 90, 110, 0.30), transparent 60%),
+    #05070f;
+}
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid rgba(125, 211, 252, 0.45);
+  border-radius: 10px;
+  box-shadow: 0 0 0 4px rgba(8, 15, 35, 0.9), 0 24px 70px rgba(0, 0, 0, 0.75), 0 0 90px rgba(56, 130, 246, 0.18);
+  background: #04060e;
+  cursor: crosshair;
+}
+#fallback {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #7d93b8;
+}
